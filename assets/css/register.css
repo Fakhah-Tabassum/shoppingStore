@@ -1,0 +1,38 @@
+body {
+    background-color: #f8f9fa;
+}
+.highlight-box {
+    border: 2px solid #c39691;
+    color: #c39691;
+    font-weight: bold;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    background-color: transparent;
+}
+.form-container {
+    max-width: 400px;
+    margin: auto;
+    margin-top: 60px;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: #c39691;
+}
+.btn-primary {
+    background-color: #c39691;
+    border-color: #c39691;
+}
+.btn-primary:hover {
+    background-color: #b1847e;
+    border-color: #b1847e;
+}
+.btn-outline-secondary img {
+    margin-right: 5px;
+}
+.sign-up{
+    color: #b1847e;
+}

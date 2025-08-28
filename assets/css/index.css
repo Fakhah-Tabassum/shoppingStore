@@ -1,0 +1,144 @@
+
+.highlight-box {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e5c0ba;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d6a9a3;
+    font-weight: bold;
+    font-size: 30px;
+    border-radius: 5px;
+}
+
+.search-icon-btn {
+    background-color: transparent;
+    border: none;
+    color: #d6a9a3;
+}
+
+.icon-box {
+    border: 1px solid #e5c0ba;
+    border-radius: 5px;
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+    cursor: pointer;
+}
+
+.icon-box i {
+    color: #d6a9a3;
+}
+
+.icon-box:hover {
+    background-color: #f7e8e6;
+    color: #d6a9a3;
+}
+
+.icon-box:hover i {
+    color: #c68f89;
+}
+
+.category {
+    background-color: #e19c94;
+}
+
+.category-box {
+    border: 1px solid #eee;
+    border-radius: 5px;
+
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.carousel-item img {
+    height: 440px;
+    object-fit: cover;
+}
+
+.category-box:hover {
+    background-color: #f7e8e6;
+    color: #d6a9a3;
+}
+
+.icons {
+    color: #c68f89;
+}
+
+.collection-banner {
+    background-color: #f1f3ff;
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+    height: 300px;
+}
+
+.collection-img {
+    position: absolute;
+    bottom: 0;
+    max-height: 100%;
+}
+
+.collection-spring .collection-img {
+    left: 0;
+}
+
+.collection-winter .collection-img {
+    right: 0;
+}
+
+.collection-text {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.shop-btn {
+    border: 1px solid #d29fa3;
+    background: transparent;
+    color: #d29fa3;
+    padding: 0.5rem 1rem;
+}
+
+.shop-btn:hover {
+    background-color: #e19c94;
+    color: black;
+}
+
+.sale {
+    color: #c68f89;
+}
+
+.submit {
+    background-color: #c38c87;
+    width: 150px;
+}
+
+.submit:hover {
+    background-color: #cd8179;
+}
+.zoom-img {
+    transition: transform 0.3s ease;
+}
+.zoom-img:hover {
+    transform: scale(1.1);
+}
+.cards-logo{
+    padding: 50px 0;
+}
+.links{
+    border: 1px solid  #cd8179;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.links:hover{
+    color: white;
+    background-color: #c38c87;
+
+}

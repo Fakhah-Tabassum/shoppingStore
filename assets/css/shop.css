@@ -1,0 +1,109 @@
+.filter-count {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 2px 10px;
+    font-size: 0.9rem;
+    color: #212529;
+    background-color: #f8f9fa;
+    min-width: 40px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.filter-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.filter-title {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.filter-group {
+    margin-bottom: 30px;
+}
+
+.form-check-input:checked {
+    background-color: #e19c94;
+    border-color: #e19c94;
+}
+
+.icons {
+    color: #e19c94;
+}
+.highlight-box {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #e5c0ba;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d6a9a3;
+    font-weight: bold;
+    font-size: 30px;
+    border-radius: 5px;
+}
+.dropdown-item {
+    border: 1px solid transparent;
+}
+
+.dropdown-item.custom-hover:hover {
+    background-color: #c68f89;
+    color: #fff;
+    border: 1px solid #c68f89;
+}
+
+.custom-pagination .page-link {
+    color: #d19891;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.custom-pagination .page-link:hover {
+    background-color: #e19c94;
+    color: white;
+}
+
+.custom-pagination .page-item.active .page-link {
+    background-color: #d19891;
+    border-color: #d19891;
+    color: white;
+}
+
+.custom-pagination .page-link:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.nav-heading {
+    color: #d19891;
+}
+
+.hero {
+    padding: 100px;
+    background-color: rgb(236, 237, 239);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.accordion-button {
+    background-color: #d19891;
+    color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #d19891;
+    color: white;
+}
+
+.accordion-button:focus {
+    box-shadow: none !important;
+    outline: none;
+}
